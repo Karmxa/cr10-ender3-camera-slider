@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520">
+
+  <defs>
+    <style>
+      .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 20px; font-weight: 800; fill: #111827; letter-spacing: 0.4px; }
+      .subtitle { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #1f2937; }
+      .label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 600; fill: #1f2937; }
+      .small { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 11px; fill: #4b5563; }
+      .tiny { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #ffffff; }
+      .badge-green { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 700; fill: #065f46; }
+      .badge-red { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 700; fill: #991b1b; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; font-weight: 700; }
+    </style>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrow-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#374151"/>
+    </marker>
+  </defs>
+
+  <rect width="100%" height="100%" rx="12" fill="#f9fafb" stroke="#e5e7eb" stroke-width="2"/>
+  <rect x="0" y="0" width="1000" height="52" rx="12" fill="#111827"/>
+  <rect x="0" y="36" width="1000" height="16" fill="#111827"/>
+  <text x="24" y="33" font-family="-apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#ffffff" letter-spacing="0.5">PHASE 3 &amp; 5: ENDER 3 PRO WIRING — KEEP ONLY 5 CONNECTIONS</text>
+
+  <!-- Left: MeanWell PSU -->
+  <rect x="24" y="76" width="205" height="310" rx="10" fill="#e5e7eb" stroke="#4b5563" stroke-width="2"/>
+  <text x="126" y="102" text-anchor="middle" class="subtitle">Ender 3 Pro 24V PSU</text>
+  <text x="126" y="119" text-anchor="middle" class="small">(Silver MeanWell Box)</text>
+
+  <!-- Voltage switch -->
+  <rect x="46" y="136" width="160" height="44" rx="6" fill="#fef2f2" stroke="#ef4444" stroke-width="1.5"/>
+  <rect x="56" y="148" width="28" height="18" rx="3" fill="#dc2626"/>
+  <text x="70" y="161" text-anchor="middle" class="tiny">115V</text>
+  <text x="94" y="154" class="badge-red">Check Red Switch!</text>
+  <text x="94" y="170" class="small">Must be 115V in US</text>
+
+  <!-- Sealed AC Cover Warning -->
+  <rect x="38" y="250" width="177" height="120" rx="8" fill="#1f2937" stroke="#dc2626" stroke-width="2.5"/>
+  <rect x="52" y="264" width="149" height="24" rx="4" fill="#dc2626"/>
+  <text x="126" y="280" text-anchor="middle" class="tiny">DO NOT OPEN AC COVER</text>
+  <text x="126" y="308" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#e5e7eb">Wall plug + red power switch</text>
+  <text x="126" y="325" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#e5e7eb">stay 100% sealed inside here.</text>
+  <text x="126" y="346" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#fca5a5">Unplug wall cord first!</text>
+
+  <!-- Yellow XT60 plug -->
+  <rect x="242" y="200" width="58" height="24" rx="4" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+  <text x="271" y="216" text-anchor="middle" class="mono" fill="#713f12">XT60</text>
+  <line x1="229" y1="212" x2="242" y2="212" stroke="#059669" stroke-width="4"/>
+  <line x1="300" y1="212" x2="342" y2="212" stroke="#059669" stroke-width="4" marker-end="url(#arrow-green)"/>
+  <circle cx="271" cy="182" r="12" fill="#059669"/>
+  <text x="271" y="186" text-anchor="middle" class="tiny">1</text>
+
+  <!-- Center: Ender 3 Pro Mainboard -->
+  <rect x="345" y="76" width="335" height="340" rx="10" fill="#064e3b" stroke="#065f46" stroke-width="2.5"/>
+  <text x="512" y="102" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="800" fill="#ffffff">ENDER 3 PRO MAINBOARD</text>
+  <text x="512" y="118" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#a7f3d0">(Check version text: V4.2.2/4.2.7 = Silent)</text>
+
+  <!-- Left edge green screw terminals -->
+  <!-- POWER (KEEP!) -->
+  <rect x="355" y="192" width="72" height="38" rx="4" fill="#10b981" stroke="#ffffff" stroke-width="2"/>
+  <text x="391" y="209" text-anchor="middle" class="tiny">POWER</text>
+  <text x="391" y="222" text-anchor="middle" class="tiny">KEEP!</text>
+
+  <!-- BED HEATER (REMOVE) -->
+  <rect x="355" y="242" width="72" height="34" rx="4" fill="#7f1d1d" stroke="#fca5a5" stroke-width="1.5"/>
+  <text x="391" y="257" text-anchor="middle" class="tiny">BED HTR</text>
+  <text x="391" y="270" text-anchor="middle" class="tiny" fill="#fca5a5">✕ REMOVE</text>
+
+  <!-- HOTEND HEATER (REMOVE) -->
+  <rect x="355" y="284" width="72" height="34" rx="4" fill="#7f1d1d" stroke="#fca5a5" stroke-width="1.5"/>
+  <text x="391" y="299" text-anchor="middle" class="tiny">NOZZLE</text>
+  <text x="391" y="312" text-anchor="middle" class="tiny" fill="#fca5a5">✕ REMOVE</text>
+
+  <!-- HOTEND FAN (REMOVE!) -->
+  <rect x="355" y="326" width="72" height="34" rx="4" fill="#7f1d1d" stroke="#fca5a5" stroke-width="1.5"/>
+  <text x="391" y="341" text-anchor="middle" class="tiny">LOUD FAN</text>
+  <text x="391" y="354" text-anchor="middle" class="tiny" fill="#fca5a5">✕ REMOVE</text>
+
+  <!-- Top right port: EXP3 (LCD) -->
+  <rect x="592" y="136" width="76" height="34" rx="4" fill="#10b981" stroke="#ffffff" stroke-width="2"/>
+  <text x="630" y="157" text-anchor="middle" class="tiny">EXP3 (LCD)</text>
+
+  <!-- Middle right: TH0 + TB (Thermistors) -->
+  <rect x="592" y="194" width="76" height="44" rx="4" fill="#10b981" stroke="#ffffff" stroke-width="2"/>
+  <text x="630" y="213" text-anchor="middle" class="tiny">TH0 + TB</text>
+  <text x="630" y="227" text-anchor="middle" class="tiny">KEEP!</text>
+
+  <!-- Motor ports (X, Y, Z, E) -->
+  <rect x="448" y="366" width="44" height="36" rx="4" fill="#7f1d1d" stroke="#fca5a5" stroke-width="1.5"/>
+  <text x="470" y="382" text-anchor="middle" class="tiny">X</text>
+  <text x="470" y="395" text-anchor="middle" class="tiny" fill="#fca5a5">✕</text>
+
+  <rect x="500" y="366" width="56" height="36" rx="4" fill="#10b981" stroke="#ffffff" stroke-width="2"/>
+  <text x="528" y="382" text-anchor="middle" class="tiny">Y MOT</text>
+  <text x="528" y="395" text-anchor="middle" class="tiny">KEEP!</text>
+
+  <rect x="564" y="366" width="44" height="36" rx="4" fill="#7f1d1d" stroke="#fca5a5" stroke-width="1.5"/>
+  <text x="586" y="382" text-anchor="middle" class="tiny">Z</text>
+  <text x="586" y="395" text-anchor="middle" class="tiny" fill="#fca5a5">✕</text>
+
+  <rect x="616" y="366" width="44" height="36" rx="4" fill="#7f1d1d" stroke="#fca5a5" stroke-width="1.5"/>
+  <text x="638" y="382" text-anchor="middle" class="tiny">E</text>
+  <text x="638" y="395" text-anchor="middle" class="tiny" fill="#fca5a5">✕</text>
+
+  <!-- Endstop ports (X-STOP, Y-STOP, Z-STOP) -->
+  <rect x="448" y="294" width="54" height="32" rx="4" fill="#7f1d1d" stroke="#fca5a5" stroke-width="1.5"/>
+  <text x="475" y="308" text-anchor="middle" class="tiny">X-STOP</text>
+  <text x="475" y="320" text-anchor="middle" class="tiny" fill="#fca5a5">✕</text>
+
+  <rect x="510" y="294" width="66" height="32" rx="4" fill="#10b981" stroke="#ffffff" stroke-width="2"/>
+  <text x="543" y="308" text-anchor="middle" class="tiny">Y-STOP</text>
+  <text x="543" y="320" text-anchor="middle" class="tiny">KEEP!</text>
+
+  <rect x="584" y="294" width="54" height="32" rx="4" fill="#7f1d1d" stroke="#fca5a5" stroke-width="1.5"/>
+  <text x="611" y="308" text-anchor="middle" class="tiny">Z-STOP</text>
+  <text x="611" y="320" text-anchor="middle" class="tiny" fill="#fca5a5">✕</text>
+
+  <!-- Right side targets -->
+  <!-- 2. LCD Screen -->
+  <rect x="752" y="76" width="224" height="92" rx="10" fill="#1f2937" stroke="#111827" stroke-width="2"/>
+  <rect x="770" y="94" width="118" height="56" rx="4" fill="#2563eb" stroke="#93c5fd" stroke-width="2"/>
+  <text x="829" y="119" text-anchor="middle" class="tiny">Ender 3 LCD</text>
+  <text x="829" y="135" text-anchor="middle" class="tiny">Print from TF</text>
+  <circle cx="932" cy="122" r="20" fill="#4b5563" stroke="#d1d5db" stroke-width="2"/>
+  <text x="932" y="158" text-anchor="middle" class="tiny" fill="#d1d5db">Knob</text>
+  <path d="M 668,153 L 748,125" fill="none" stroke="#059669" stroke-width="3.5" marker-end="url(#arrow-green)"/>
+  <circle cx="710" cy="138" r="12" fill="#059669"/>
+  <text x="710" y="142" text-anchor="middle" class="tiny">2</text>
+
+  <!-- 3. Coiled Thermistors -->
+  <rect x="752" y="184" width="224" height="84" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="766" y="206" class="badge-green">2 Tiny White Thermistors</text>
+  <text x="766" y="224" class="small">Free from hotend &amp; bed without</text>
+  <text x="766" y="239" class="small">cutting. Tape tips &amp; tuck in box!</text>
+  <text x="766" y="256" class="small" font-weight="700" fill="#065f46">(Prevents MINTEMP error!)</text>
+  <line x1="668" y1="216" x2="748" y2="216" stroke="#059669" stroke-width="3.5" marker-end="url(#arrow-green)"/>
+  <circle cx="710" cy="216" r="12" fill="#059669"/>
+  <text x="710" y="220" text-anchor="middle" class="tiny">3</text>
+
+  <!-- 5. CR-10 Y-Limit Switch -->
+  <rect x="752" y="286" width="224" height="62" rx="10" fill="#ffffff" stroke="#059669" stroke-width="2"/>
+  <text x="766" y="309" class="label">CR-10 Y-Limit Switch</text>
+  <text x="766" y="326" class="small">Keep yellow-tagged Y-STOP in</text>
+  <text x="766" y="340" class="small">board → plug into CR-10 switch</text>
+  <path d="M 576,310 L 748,316" fill="none" stroke="#059669" stroke-width="3.5" marker-end="url(#arrow-green)"/>
+  <circle cx="710" cy="314" r="12" fill="#059669"/>
+  <text x="710" y="318" text-anchor="middle" class="tiny">5</text>
+
+  <!-- 4. CR-10 Y-Motor -->
+  <rect x="752" y="366" width="224" height="62" rx="10" fill="#ffffff" stroke="#059669" stroke-width="2"/>
+  <text x="766" y="389" class="label">CR-10 Y-Axis Motor</text>
+  <text x="766" y="406" class="small">Keep yellow-tagged Y cable in</text>
+  <text x="766" y="420" class="small">board → plug into CR-10 motor</text>
+  <path d="M 528,402 L 528,434 L 710,434 L 748,402" fill="none" stroke="#059669" stroke-width="3.5" marker-end="url(#arrow-green)"/>
+  <circle cx="710" cy="434" r="12" fill="#059669"/>
+  <text x="710" y="438" text-anchor="middle" class="tiny">4</text>
+
+  <!-- Bottom Legend Bar -->
+  <rect x="24" y="454" width="952" height="46" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5"/>
+  <text x="42" y="482" class="badge-red">✕ UNPLUG / UNSCREW EVERYTHING ELSE:</text>
+  <text x="310" y="482" class="small" fill="#7f1d1d">X, Z, E motors · X-STOP &amp; Z-STOP · Bed Heater · Nozzle Heater · Loud Hotend Cooling Fan (so audio stays silent!)</text>
+
+</svg>
